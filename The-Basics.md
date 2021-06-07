@@ -74,7 +74,11 @@ Optional: you can read about `let` vs `var` [here](https://stackoverflow.com/a/1
 ## Types and Basic Operators
 
 ### Numbers
-Unlike Python, Java, or C, JavaScript makes no distinction between integers and floating point numbers. Instead, every number is technically a float (including array access, which we'll see later!). You can do math like usual:
+Unlike Python, Java, or C, JavaScript makes no distinction between integers and floating point numbers. Instead, every number is technically a float (including array access, which we'll see later!).
+
+> There are some exceptions to this with more recent versions of JavaScript. As a beginner, you absolutely do not need to worry about this.
+
+You can do math like usual:
 
 ```js
 console.log(49 + 51); // 100
@@ -147,4 +151,23 @@ JS also has **string templates**, which allow you to have arbitrary JS expressio
 const my_template_str = `The answer is ${40 + 2}`;
 console.log(my_template_str);
 // Prints "The answer is 42". Note the backticks `` and the ${} syntax.
+```
+
+### Comparisons
+Testing if numbers are larger or smaller looks like you'd expect:
+
+```js
+console.log(4 > 3);  // true
+console.log(5 < -4); // false
+console.log(4 >= 4); // true
+console.log(6 <= 5); // false
+```
+
+A big source of confusion in JavaScript is that there are two operators to test for equality: `==` and `===`. [Here's a detailed comparison of the two (optional)](https://www.c-point.com/javascript_tutorial/jsgrpComparison.htm). As a rule of thumb, the `==` operator can sometimes produce unexpected results, so you should stick to the `===` operator.
+
+```js
+console.log("SMART" === "SMART"); // true
+console.log("SMART" === "smart"); // false
+console.log(4 === 4);             // true
+console.log(false === false);     // true
 ```
