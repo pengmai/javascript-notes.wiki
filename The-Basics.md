@@ -10,7 +10,7 @@ console.warn('你好!');
 console.error('¡Hola!');
 ```
 
-## Comments
+# Comments
 JS uses C-style comments. There are single-line comments (just like `#` in Python) and multi-line comments (kind of like `"""  """` in Python).
 
 ```js
@@ -22,7 +22,7 @@ multi-line comment.
 */
 ```
 
-## Variables
+# Variables
 
 Unlike Python, there are separate ways to *declare* a variable and *assign* to it. Variables must be declared before they are used.
 
@@ -47,7 +47,7 @@ console.log(my_constant); // Prints 4.
 my_constant = 5; // ERROR! You can't reassign a "const" value.
 ```
 
-### Variable Scope
+## Variable Scope
 Variables are bound by their scope - every place you see a set of {}. Outside of their scope, they are no longer declared. As we'll see shortly, scopes are used in functions, if statements, and loops.
 ```js
 {
@@ -63,7 +63,7 @@ undeclared_variable = 10; // Won't throw an error, but this can lead to subtle b
 ```
 Optional: you can read about assignment-without-declaration [here](https://stackoverflow.com/a/61691521).
 
-### The `var` Keyword
+## The `var` Keyword
 
 Pre-ES6 JavaScript uses the "var" keyword to declare variables. This will work, but has subtle differences that may cause bugs if you aren't careful.
 ```js
@@ -71,9 +71,9 @@ var old_style_declaration = 10; // Should be avoided. Use 'let' or 'const' inste
 ```
 Optional: you can read about `let` vs `var` [here](https://stackoverflow.com/a/11444416).
 
-## Types and Basic Operators
+# Types and Basic Operators
 
-### Numbers
+## Numbers
 Unlike Python, Java, or C, JavaScript makes no distinction between integers and floating point numbers. Instead, every number is technically a float (including array access, which we'll see later!).
 
 > There are some exceptions to this with more recent versions of JavaScript. As a beginner, you absolutely do not need to worry about this.
@@ -97,7 +97,7 @@ JS also has `NaN`, which means "Not a Number". This is a special value that is b
 console.log('a' * 4); // NaN
 ```
 
-### Null and Undefined
+## Null and Undefined
 `null` and `undefined` are two values in JavaScript that represent the concept of nothing. This is like `None` in Python. The fact that there are two values to represent nothing is often a source of confusion for beginners, so conceptually they are meant as follows:
 
 - `undefined` means a value has been declared but not yet assigned to.
@@ -107,7 +107,7 @@ Optional: [this picture tries to explain the difference between null and undefin
 
 If that doesn't make sense to you, you're not alone. The good news is that in practice, if a value is either `null` or `undefined`, oftentimes we don't care which one it is; we write our code to treat them both the same. This is related to the concept of "falsiness", which we'll see below.
 
-### Booleans
+## Booleans
 JavaScript has the boolean literals `true` and `false`. The basic operators use the same syntax as C or Java:
 
 ```js
@@ -132,12 +132,12 @@ my_coerced_bool = bool(some_var)
 
 In both examples, the resulting value of `my_coerced_bool` depends on whether the value of `some_var` is **truthy** or **falsy**.
 
-### Truthiness and Falsiness
+## Truthiness and Falsiness
 Several places in JavaScript perform some kind of check to see if a value is true or false (think if-statements and loops). JavaScript allows you to pass any value of any type into these places, so the resulting behaviour is determined by whether the value is *truthy* or *falsy*. **Falsy** values are generally one of `false`, `null`, `undefined`, `0`, `''` (the empty string). [Here's a complete list of falsy values](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). A **truthy** value is defined as any value that is not falsy.
 
 A lot of JS code is written that simply checks if a value is truthy or falsy. You'll see some examples in the later section on conditionals. This is why we usually don't care to differentiate whether something is `null` or `undefined`, since both are falsy.
 
-### Strings
+## Strings
 Like Python, string literals in JavaScript can be surrounded by single quotes or double quotes.
 
 ```js
@@ -153,7 +153,7 @@ console.log(my_template_str);
 // Prints "The answer is 42". Note the backticks `` and the ${} syntax.
 ```
 
-### Comparisons
+## Comparisons
 Testing if numbers are larger or smaller looks like you'd expect:
 
 ```js
