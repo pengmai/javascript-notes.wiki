@@ -76,7 +76,7 @@ Optional: you can read about `let` vs `var` [here](https://stackoverflow.com/a/1
 ## Numbers
 Unlike Python, Java, or C, JavaScript makes no distinction between integers and floating point numbers. Instead, every number is technically a float (including array access, which we'll see later!).
 
-> There are some exceptions to this with more recent versions of JavaScript. As a beginner, you absolutely do not need to worry about this.
+> There are some exceptions to this with more recent versions of JavaScript, which include features like `BigInt` and typed arrays. As a beginner, you absolutely do not need to worry about this.
 
 You can do math like usual:
 
@@ -133,7 +133,7 @@ my_coerced_bool = bool(some_var)
 In both examples, the resulting value of `my_coerced_bool` depends on whether the value of `some_var` is **truthy** or **falsy**.
 
 ## Truthiness and Falsiness
-Several places in JavaScript perform some kind of check to see if a value is true or false (think if-statements and loops). JavaScript allows you to pass any value of any type into these places, so the resulting behaviour is determined by whether the value is *truthy* or *falsy*. **Falsy** values are generally one of `false`, `null`, `undefined`, `0`, `''` (the empty string). [Here's a complete list of falsy values](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). A **truthy** value is defined as any value that is not falsy.
+Several places in JavaScript perform some kind of check to see if a value is true or false (think if-statements and loops). JavaScript allows you to pass any value of any type into these places, so the resulting behaviour is determined by whether the value is *truthy* or *falsy*. **Falsy** values are generally one of `false`, `null`, `undefined`, `0`, and `''` (the empty string). [Here's a complete list of falsy values](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). A **truthy** value is defined as any value that is not falsy.
 
 A lot of JS code is written that simply checks if a value is truthy or falsy. You'll see some examples in the later section on conditionals. This is why we usually don't care to differentiate whether something is `null` or `undefined`, since both are falsy.
 
