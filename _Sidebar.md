@@ -1,4 +1,5 @@
-1. [[Introduction]]
+1. [[Home]]
+0. [[Introduction]]
 0. [[The Basics]]
 0. [[Control Flow]]
 0. [[Functions]]
