@@ -81,6 +81,7 @@ console.log(drink); // 'nothing for me'
 
 # Loops
 
+## `while` loops
 Like Python, JavaScript has both `for` and `while` loops. While loops are pretty much the same as Python.
 
 In Python:
@@ -102,6 +103,7 @@ while (i != 5) {
 
 Just like `if` statements, the parentheses are required around the condition.
 
+## `for` loops
 `for` loops are somewhat trickier, and they have more variations. Right now, we'll only cover the most basic variant. We'll revisit the other variants (`for ... of` and `for ... in`) when we cover Arrays and Objects.
 
 The most basic variant doesn't really exist in Python, but it should look familiar if you have experience in Java or C:
@@ -118,6 +120,8 @@ The syntax for your classic `for` loop is `for (initialization ; exit condition 
 1. Initialization: this code runs before the start of the first loop.
 0. Exit condition: this code is checked at the end of each iteration. If it is truthy, the loop ends. Otherwise, the loop iterates again.
 0. Increment: this code runs after each iteration.
+
+### Footnote: loops in the real world
 
 Loops are actually somewhat rare in everyday JS (A previous manager of mine who wrote JS every day said it had been years since he'd written a loop in it!). This is because the behaviour of loops can be implemented in other ways (using functions like `map`, `filter`, and `reduce`) that many JS developers find easier to read and less error-prone. We're covering loops here just so you're not lost if you do end up seeing one in the wild.
 - This is true for both the basic variant here and the `for ... of` and `for ... in` loops that we'll get to in a bit.
