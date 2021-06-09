@@ -16,6 +16,8 @@ Notice that we've created an HTML file and *embedded* some JS within a `<script>
 
 > In practice we usually won't write JavaScript *directly* in our HTML files, but the HTML files will *link* to the `.js` JavaScript files that we write. More on this later.
 
+Another thing worth noting is that the developer console is an immensely useful tool for experimenting and debugging. It behaves similarly to the Python REPL, executing the code you enter and immediately returning the results. In future sections, I highly recommend copying and pasting the code snippets into your developer console to see how they behave.
+
 ## Server-side JavaScript
 
 Create a file named `hello.js` with the following contents:
