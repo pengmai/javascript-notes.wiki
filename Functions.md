@@ -158,3 +158,19 @@ console.log(myvar); // true: Now, myvar is a boolean.
 ```
 
 We just assigned a function to a variable that used to hold a string. This is another aspect of first-class functions: they're **just** values, same as strings, numbers, and booleans.
+
+### Footnote: if I can pass in a function, can I return one, too?
+
+Yes! This is also totally valid in JavaScript:
+```js
+const adder = x => {
+    return y => x + y;
+};
+
+const add3 = adder(3);
+
+console.log(add3(5));     // 8
+console.log(adder(2)(3)); // 5: note the double call!
+```
+
+This is less common in everyday JS code, but is immensely useful if you're writing more sophisticated programs. Given that it's less common, it's okay if you don't immediately see the benefit in doing this.
