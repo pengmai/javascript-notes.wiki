@@ -1,5 +1,3 @@
-This document is geared to get you quickly up to speed assuming basic prior experience with Python that you'd get from a first year Computer Science course. JavaScript borrows syntactic constructs from C and Java, so some cursory familiarity with those languages is helpful but not required.
-
 # Running JavaScript: Hello, World!
 
 First, we'll learn how to run our JavaScript code. There are two main places that JS typically executes: on the client and the server.
