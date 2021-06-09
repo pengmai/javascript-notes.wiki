@@ -38,6 +38,6 @@ Congratulations, you've just programmed JavaScript on both the client and server
 
 One of the biggest hurdles to learning JavaScript as a new developer is that the language has undergone significant evolutions since its inception. [You can read about it here (totally optional)](https://www.springboard.com/blog/data-science/history-of-javascript/). When reading about JS on the internet, you may come across the following terms:
 
-- When people say "ECMAScript", they almost always mean JavaScript.
+- When people say "ECMAScript", they almost always effectively mean JavaScript.
 - "ES6" is the same thing as "ES2015", which is again the same thing as "ECMAScript 6". Both of these terms refer to a relatively recent version of JavaScript.
   - You should generally prefer using ES6 techniques to older techniques wherever possible (`let`/`const` instead of `var` - more on this later!)
