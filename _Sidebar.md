@@ -3,3 +3,4 @@
 0. [[The Basics]]
 0. [[Control Flow]]
 0. [[Functions]]
+0. [[Objects and Arrays]]
