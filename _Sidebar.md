@@ -4,3 +4,4 @@
 0. [[Control Flow]]
 0. [[Functions]]
 0. [[Objects and Arrays]]
+0. [[Asynchronous JavaScript]]
