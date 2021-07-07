@@ -153,6 +153,18 @@ You should now be able to go to http://localhost:3000/users on your browser, at 
 
 Before we go further, we'll need to discuss how best to test your API. You can use your browser to run simple GET requests, but for anything beyond that, you'll either want to use something like the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) or [Postman](https://www.postman.com/). I recommend Postman for a good mix of simplicity and power; see if you can call our `GET http://localhost/users` endpoint from it.
 
+### CORS
+
+If you decide to use the Fetch API, you should add the following code underneath your "database" code. This is due to [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS), which is a security measure in your browser that by default will disable network requests to different sites. If, for example, you have an HTML file where you've implemented an API client using Fetch, your browser will interpret this as a different website than your server. Different ports are also considered different websites (so http://localhost:3000 is considered a different website than http://localhost:3001).
+
+We can tell Express to enable these requests despite coming from different sites with the following middleware (more on middleware later):
+```js
+app.use((req, res, next) => {
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  next();
+});
+```
+
 ## Creating users
 
 Let's add a handler to create new users in our database. First, we'll want to tell Express to enable reading from request bodies. Add the following line just below our database functions:
